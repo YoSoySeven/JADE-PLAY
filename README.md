@@ -1,2 +1,2 @@
-# JUMANJI-TV
-JUMANJI TV - Aplicación para Android TV y Fire TV
+# JADE PLAY
+JADE PLAY - Reproductor video Jellyfin para Android y Fire TV
